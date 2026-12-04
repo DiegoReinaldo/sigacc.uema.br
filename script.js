@@ -49,7 +49,7 @@ const AtividadesPorGrupo = { // Lista de Atividades por Grupos temáticos
         'Apresentação de trabalhos em seminários, encontros, jornadas, colóquios, workshops locais',
         'Participação como ouvinte em palestras, congressos, seminários, conferências, encontros, workshops',
         'Participação em audiências de defesas de monografias, dissertações e teses',
-        'Organização de eventos: seminários, congressos, encontros, jornadas e colóquios'
+        'Organização de eventos: seminários, congressos, encontros, jornadas e colóquios',
         'Participação em jornadas de inovação (empreendedorismo inovador - hackthon, ideathon)'
     ],
 
