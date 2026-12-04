@@ -50,6 +50,7 @@ const AtividadesPorGrupo = { // Lista de Atividades por Grupos temáticos
         'Participação como ouvinte em palestras, congressos, seminários, conferências, encontros, workshops',
         'Participação em audiências de defesas de monografias, dissertações e teses',
         'Organização de eventos: seminários, congressos, encontros, jornadas e colóquios'
+        'Participação em jornadas de inovação (empreendedorismo inovador - hackthon, ideathon)'
     ],
 
     'GRUPO IV - Vivências de gestão': [
@@ -104,6 +105,7 @@ const opcoesAtividades = [ // Lista de atividades
     'Participação como ouvinte em palestras, congressos, seminários, conferências, encontros, workshops',
     'Participação em audiências de defesas de monografias, dissertações e teses',
     'Organização de eventos: seminários, congressos, encontros, jornadas e colóquios',
+    'Participação em jornadas de inovação (empreendedorismo inovador - hackthon, ideathon)',
     'Participação na composição de empresa júnior do Curso',
     'Participação na diretoria do centro Acadêmico do Curso',
     'Participação na condição de representante estudantil no colegiado de curso, assembleia departamental ou conselho de centro',
@@ -234,6 +236,11 @@ const configAtividades = { // Traz todas as configurações necessárias para o 
     'Organização de eventos: seminários, congressos, encontros, jornadas e colóquios': {
         maxHorasValidadas: 20,
         maxHoras: 60,
+        restricao: 'registro'
+    },
+    'Participação em jornadas de inovação (empreendedorismo inovador - hackthon, ideathon)':{
+        maxHorasValidadas: 30,
+        maxHoras: 80,
         restricao: 'registro'
     },
     'Participação na composição de empresa júnior do Curso': {
